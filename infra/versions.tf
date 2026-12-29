@@ -24,7 +24,7 @@ provider "aws" {
       Project     = "eventflow"
       Environment = var.environment
       ManagedBy   = "terraform"
-      Repository  = "github.com/FRED2030/aws-serverless-event-pipeline"
+      Repository  = "github.com/fred2030/aws-serverless-event-pipeline"
     }
   }
 }

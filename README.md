@@ -1,6 +1,6 @@
 # EventFlow: event-driven order pipeline on AWS serverless
 
-[![ci](https://github.com/FRED2030/aws-serverless-event-pipeline/actions/workflows/ci.yml/badge.svg)](https://github.com/FRED2030/aws-serverless-event-pipeline/actions/workflows/ci.yml)
+[![ci](https://github.com/fred2030/aws-serverless-event-pipeline/actions/workflows/ci.yml/badge.svg)](https://github.com/fred2030/aws-serverless-event-pipeline/actions/workflows/ci.yml)
 
 An order API that answers in milliseconds and never loses an order. The API only validates and **queues** each order. Everything after that runs asynchronously: a consumer stores the order exactly once and publishes an event, and that event starts a **Step Functions** workflow that runs a risk check and records the decision.
 

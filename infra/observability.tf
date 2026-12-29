@@ -3,7 +3,7 @@
 # Every alarm links to a runbook.
 
 locals {
-  runbooks = "https://github.com/FRED2030/aws-serverless-event-pipeline/blob/main/docs/runbooks"
+  runbooks = "https://github.com/fred2030/aws-serverless-event-pipeline/blob/main/docs/runbooks"
 }
 
 resource "aws_sns_topic" "alarms" {
